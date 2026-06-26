@@ -1,0 +1,28 @@
+Informations sur la banque ENSET Bank
+
+Types de comptes disponibles :
+- Compte Courant (CurrentAccount) : permet un découvert autorisé, ideal pour les operations quotidiennes.
+- Compte Epargne (SavingAccount) : offre un taux d'interet, ideal pour epargner de l'argent.
+
+Operations possibles :
+- DEBIT : retirer de l'argent d'un compte.
+- CREDIT : ajouter de l'argent a un compte.
+- Virement (transfer) : transferer de l'argent d'un compte vers un autre.
+
+Horaires d'ouverture :
+La banque est ouverte du lundi au vendredi de 8h30 a 16h30.
+Le service client est disponible par telephone au 0522-000-000.
+
+Frais bancaires :
+- Ouverture de compte : gratuite.
+- Frais de tenue de compte : 30 DH par mois pour le compte courant.
+- Le compte epargne n'a pas de frais de tenue.
+
+Securite :
+Toutes les transactions sont securisees avec une authentification JWT.
+Chaque operation est enregistree avec l'identifiant de l'utilisateur qui l'a effectuee.
+
+Contact :
+Email : support@ensetbank.ma
+Telephone : 0522-000-000
+Adresse : Mohammedia, Maroc
